@@ -322,10 +322,26 @@
    },
    "unpriced_tokens": 69,
    "nep245_tokens": 33
+  },
+  {
+   "date": "2026-11-29",
+   "block": 226679476,
+   "tokens_held": 210,
+   "priced_usd": "110353098",
+   "by_group_usd": {
+    "stablecoins": "42161679",
+    "NEAR": "36222669",
+    "BTC": "8922993",
+    "ETH": "3303443",
+    "ZEC": "14206725",
+    "other": "5535590"
+   },
+   "unpriced_tokens": 69,
+   "nep245_tokens": 33
   }
  ],
  "fetched": {
-  "fetched_utc": "2026-11-28T07:52:19Z",
+  "fetched_utc": "2026-11-29T07:31:09Z",
   "files": {
    "data/raw/confidential_treasury/223688383/balances_0.json": "dd9d151b83a4451b83e49948118833e44be4a59d2b1f04de654a75ea940603ab",
    "data/raw/confidential_treasury/223688383/balances_1.json": "3b238689c06f2ac1d45b03f529549c77b91d0c548710f2761f4ee8d52a0a3ddc",
@@ -483,6 +499,14 @@
    "data/raw/confidential_treasury/226526954/tokens_0.json": "fa4d0693e096b1aa14775086303db9483a5626a697c54f30ae385e1e8e04bfb2",
    "data/raw/confidential_treasury/226526954/tokens_1.json": "ed3adb1402ae874676a19c8ea8c46c92faa2c6c41522fa74b695aa627566ee02",
    "data/raw/confidential_treasury/226526954/tokens_2.json": "49234412a063b994a22f932d5da459bbbd4accc3815c2e979735c907f5a5e301",
+   "data/raw/confidential_treasury/226679476/balances_0.json": "65032444adc4d9b1868e7d2fd5b1742878084379e61a10ece72fc7e73feae98a",
+   "data/raw/confidential_treasury/226679476/balances_1.json": "f6953f7c3ca454d86272efbe54cc7dbe82c1c1432e584a7ac01afef29c5108bc",
+   "data/raw/confidential_treasury/226679476/balances_2.json": "b48ec76e563726b4fad816d7ec8fdbb61a913d72852977da62370c7cfaaf5e53",
+   "data/raw/confidential_treasury/226679476/balances_3.json": "079b8e5be79dc5800b1b20d1a8f4b93e1cd33d4824c70ca28a55023bb45eb95e",
+   "data/raw/confidential_treasury/226679476/balances_4.json": "2f68152697a886a83c70d86f0aebfaf63bb733ceb662004fe0ff6981e6fab8ac",
+   "data/raw/confidential_treasury/226679476/tokens_0.json": "ea66791161d086e7203a6895397115e2821855e0e80ec283b13ef2e5c3d05e40",
+   "data/raw/confidential_treasury/226679476/tokens_1.json": "8772e365346d458b71f0cbbfe420468e87d0eaab74fb243f4748a290fdcad154",
+   "data/raw/confidential_treasury/226679476/tokens_2.json": "a6a5d1091cd747c57fb100e325683acaf6d6947898f7fadf379d8d24f1a69690",
    "data/raw/confidential_treasury/metadata/17208628f84f5d6ad33f0da3bbbeb27ffcb398eac501a31bd6ad2011e36133a1.json": "a99a6cab90526c59833164bf48a7bc7595fa3a8dee55bae57543e8f4169150ce",
    "data/raw/confidential_treasury/metadata/2260fac5e5542a773aa44fbcfedf7c193bc2c599.factory.bridge.near.json": "38537c3a6f53ed338969d6ba446fa8aaeb7c64c1357a80df24508337a853e00d",
    "data/raw/confidential_treasury/metadata/a35923162c49cf95e6bf26623385eb431ad920d3.factory.bridge.near.json": "d2053bac2153078dd0df6fa40a7de618b0e1e2e62b12517b4668ba5517f1d3bf",
@@ -739,7 +763,11 @@
    "data/raw/confidential_treasury/prices/2026-11-27_0.json": "6db2f8adbc20a1719915f6ecaedcf85f072f6d24dccf55ed042ad6a5ee6a8866",
    "data/raw/confidential_treasury/prices/2026-11-27_1.json": "1cbc2884d0921ccfac2b4e73b12eaca0acbd2d869fecd395e15ec94a575bfab0",
    "data/raw/confidential_treasury/prices/2026-11-27_2.json": "373d63362009b04a65ea4780daed22d206b8c7c2d62139b2609939bae58bbb8e",
-   "data/raw/confidential_treasury/prices/2026-11-27_3.json": "0e85a20c8d57f9d1d543aae3c305196885557d8d53d69e42f87954ae371a5dcf"
+   "data/raw/confidential_treasury/prices/2026-11-27_3.json": "0e85a20c8d57f9d1d543aae3c305196885557d8d53d69e42f87954ae371a5dcf",
+   "data/raw/confidential_treasury/prices/2026-11-28_0.json": "e1ce56d66ccefd47b228aa75ed308a20fcba5fd7ed5a681b2b8d7128aab31ed8",
+   "data/raw/confidential_treasury/prices/2026-11-28_1.json": "e8fa341d8f05238b0d80f7fb6107cbf8786c8f2820a34fc2dab96c70d8007249",
+   "data/raw/confidential_treasury/prices/2026-11-28_2.json": "9e90625fd8e7d0a181de16fbb39fd1b88b1202cfa247796671afa7d910696d2c",
+   "data/raw/confidential_treasury/prices/2026-11-28_3.json": "f7850929f1d2d3bea7d7e8f1b7e226bc01bf907c3f69be23a3a148b7597ce80c"
   }
  }
 }
