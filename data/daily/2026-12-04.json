@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-04",
+  "window_days": 30,
+  "rule": "first block whose header timestamp is at or after 00:00:00 UTC of the date",
+  "source": {
+    "rpc": "https://archival-rpc.mainnet.fastnear.com"
+  },
+  "start": {
+    "date": "2026-11-04",
+    "height": 222942364,
+    "previous_height": 222942363
+  },
+  "end": {
+    "date": "2026-12-04",
+    "height": 227434105,
+    "previous_height": 227434104
+  },
+  "raw_files": {
+    "data/raw/accounts/222942364_1csfundsadmin.sputnik-dao.near.json": "a2020b0960d9f8c627df63d2e5e16dc899e41b2882c59ffa6c8bad669c740510",
+    "data/raw/accounts/222942364_buybacks.multisignature.near.json": "ce32cc2b7c8a5fd31bf45fe27a1300e3c4e2d4b3ca19f920a5caf7d2d4faba66",
+    "data/raw/accounts/222942364_buybacks.multisignature.near_intents_wnear.json": "5540813cd233089c4ff45e50eb7c86ba6c3dfd0a9ae376875be413851aa19230",
+    "data/raw/accounts/222942364_fefundsadmin.sputnik-dao.near.json": "fbcdd508d1b19ddd0e4b8fc4fdf2a8048ba6dbc54f7da09a7268585089255ed9",
+    "data/raw/accounts/222942364_fefundsadmin.sputnik-dao.near_intents_wnear.json": "5540813cd233089c4ff45e50eb7c86ba6c3dfd0a9ae376875be413851aa19230",
+    "data/raw/accounts/222942364_treasury.near_keys.json": "b74c2b039d6b255e815d58755a0e7768028f40d5e739c6715765ffeca22914e3",
+    "data/raw/accounts/222942364_treasury.near_nonce.json": "677125c0b0e1b0e0e478496b577f4e78b9e001eb8e774a4379b5aeb45b6f0aec",
+    "data/raw/accounts/227434105_1csfundsadmin.sputnik-dao.near.json": "eb9a64787cd4aa6ebcf5de39aef6d4ff7348d53191a9d16c5833c251a9cbb51e",
+    "data/raw/accounts/227434105_buybacks.multisignature.near.json": "e4466fda07e3ba2ad3ba5be05728dcc3fba911c67abb8b8bca7c5ccc9220a2f9",
+    "data/raw/accounts/227434105_buybacks.multisignature.near_intents_wnear.json": "d0feaa8ca9972a134409bb5443e5c6dd51e7157f2a0f6a91ff9f5cf0ef808db6",
+    "data/raw/accounts/227434105_fefundsadmin.sputnik-dao.near.json": "a1015a5d68a52946a97fb36d2943dc59180cee8adf83cf26e4a22aeeafb8529a",
+    "data/raw/accounts/227434105_fefundsadmin.sputnik-dao.near_intents_wnear.json": "d0feaa8ca9972a134409bb5443e5c6dd51e7157f2a0f6a91ff9f5cf0ef808db6",
+    "data/raw/accounts/227434105_treasury.near_keys.json": "f1874c6c352f6d41072a971fc09788204c94f156cd42e0bb65f6e604f87f912b",
+    "data/raw/accounts/227434105_treasury.near_nonce.json": "bcf0055144432045b80370b7a309e4649ce4a3920af30c16d385de9f1784d884",
+    "data/raw/blocks/block_222942363.json": "72b86fd6e9bb52c204d807dae9e75f181cd94feeda64993f00cf6d090294232f",
+    "data/raw/blocks/block_222942364.json": "d2b4e18b70d090434146de1e807da2cc5ca0e6f966a9587f47fb7e6569575f2d",
+    "data/raw/blocks/block_227434104.json": "ffb7d945c8c8300a216a6d17c91e03b0b33bd7aab140526d93e3124ca7a22573",
+    "data/raw/blocks/block_227434105.json": "3ffc8049dda24dee848c354395ced69611167652871b0dc2a84086405feb61a3"
+  }
+}
