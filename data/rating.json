@@ -11,7 +11,7 @@
     "precedence": "Avoid overrides Buy",
     "hsp029_in_force": false
   },
-  "fetched_utc": "2026-12-08T10:58:16Z",
+  "fetched_utc": "2026-12-09T11:28:14Z",
   "locks": [],
   "audited_code": [],
   "thresholds": {
@@ -23,28 +23,28 @@
   },
   "private_path": {
     "data/confidential_treasury.json": "e1f49bf6f70a7a9e808c58bbcfef4dea187278480ba7603fd41459a55887a6e1",
-    "data/confidential_treasury_daily.json": "cb697f603d0a1b2984a9a2f430fec5898e07783f44f86c4c4bf6fe723655a976"
+    "data/confidential_treasury_daily.json": "81c0434b96848481d219d036cf7a264df668942401b9b417f2e25cf863c056eb"
   },
   "raw": {
     "fees": {
-      "path": "data/raw/rating/20261208T105816Z/fees.json",
-      "sha256": "2f448a7fa128aebd3cd13bf21557d2192bb2fbdd96c69627c9af207328b62a19",
+      "path": "data/raw/rating/20261209T112814Z/fees.json",
+      "sha256": "d87f6d9ff92d033a85f40fbbe22fee6b0b0241725172d13fa6eb5572c6b1bfa9",
       "url": "https://api.llama.fi/summary/fees/near-intents?dataType=dailyFees&excludeTotalDataChartBreakdown=true"
     },
     "revenue": {
-      "path": "data/raw/rating/20261208T105816Z/revenue.json",
-      "sha256": "075dfb660b06258ca3c283a21abfd3246854fab9a14e5eca79a02e7dd114d049",
+      "path": "data/raw/rating/20261209T112814Z/revenue.json",
+      "sha256": "b65685d66755f04cacf81526719cb2bfc36118498a314007b41060e5263742f0",
       "url": "https://api.llama.fi/summary/fees/near-intents?dataType=dailyRevenue&excludeTotalDataChartBreakdown=true"
     },
     "volume": {
-      "path": "data/raw/rating/20261208T105816Z/volume.json",
-      "sha256": "73e3594868c089fec4d7f619d178b4440d62c8003c2358f2db5fcd0e814240b5",
+      "path": "data/raw/rating/20261209T112814Z/volume.json",
+      "sha256": "333eeaab940c547a15adac58de2796d46f1911f4a957add5875ce5b181338e9f",
       "url": "https://api.llama.fi/summary/dexs/near-intents?excludeTotalDataChartBreakdown=true"
     },
     "price": {
-      "path": "data/raw/rating/20261208T105816Z/price.json",
-      "sha256": "95ffa219f170f89d3ce3adcd2bf5cbc9820a8fdc5e05449c27baa337b8f5af7b",
-      "url": "https://coins.llama.fi/chart/coingecko:near?start=1790942400&span=67&period=1d"
+      "path": "data/raw/rating/20261209T112814Z/price.json",
+      "sha256": "211df6a4bb05d506a79c8d40872d6647dd18a0ddf91be1ff98e115e720fa6bc1",
+      "url": "https://coins.llama.fi/chart/coingecko:near?start=1790942400&span=68&period=1d"
     }
   }
 }
